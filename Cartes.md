@@ -1,6 +1,6 @@
 # Monde
-![](images/new_continent_map.png)
+![](cartes/images/new_continent_map.png)
 
 # Serre-de-Sang
 
-![](images/serre_de_sang.png)
+![](cartes/images/serre_de_sang.png)
