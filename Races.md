@@ -1,0 +1,1 @@
+In addition to most races of other realms, Anesir features the following races:
